@@ -1,7 +1,7 @@
 {
-  "llvmVersion": "23.1.7",
-  "llvmCommit": "6532c21545b74e8dbc62183785d397da73e2442e",
-  "llvmArchiveSha256": "ab9c60a52dc3ab0556174841efb5c0bcd7f39f40df7a61e428f415960e2c55b8",
+  "llvmVersion": "23.1.8",
+  "llvmCommit": "8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3",
+  "llvmArchiveSha256": "df3763d3af0437f90453bfce9eae5c97b4601e1561b769d678d179bdbefb6ef9",
   "emscriptenVersion": "4.0.23",
   "emsdkCommit": "c0bb220cb6e6f4e0fabb6f6db9efd53390ef5e56"
 }
